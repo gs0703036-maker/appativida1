@@ -7,6 +7,9 @@
   packages = [
     pkgs.nodejs_22
     pkgs.python3
+    pkgs.python
+    pkgs.android-tools
+    pkgs.node-glob
   ];
   # Sets environment variables in the workspace
   env = {};
@@ -15,6 +18,9 @@
     extensions = [
       # "vscodevim.vim"
       "google.gemini-cli-vscode-ide-companion"
+      "ms-python.python"
+      "bluebird1111.markdown-"
+      "dennismok2018.palantir-"
     ];
     # Enable previews and customize configuration
     previews = {
